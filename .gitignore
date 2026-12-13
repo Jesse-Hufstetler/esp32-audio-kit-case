@@ -1,0 +1,3 @@
+build/
+*.sc
+__pycache__/
