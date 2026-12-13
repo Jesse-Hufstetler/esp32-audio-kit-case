@@ -23,6 +23,7 @@ A two-part printed enclosure for the "ESP32 Audio Kit V2.2 A618" board (AI-Think
 
 ## What you need
 
+- The board: **ESP32 Audio Kit V2.2 A618** (ESP32-A1S module). The prototypes were measured from one bought on [Amazon](https://www.amazon.com/dp/B0B5XKG5NK) (JESSINIE store listing). Board revisions and clones differ slightly, so check your board against `docs/measurements.md` before printing; listings come and go.
 - A 3D printer (designed on a Bambu printer; no supports needed). PLA/PETG both fine.
 - 4x **#4 x 1/2 in. pan-head sheet metal screws** for the lid (Everbilt 824671 worked very well). Optional extra screws of the same type for the mounting holes.
 - Optional: a black paint pen to fill the labels (they are readable without it).
