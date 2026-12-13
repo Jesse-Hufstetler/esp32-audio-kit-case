@@ -32,3 +32,7 @@ The labels are readable as printed. For more contrast, fill the engraved text an
 - Layer height 0.2 mm, first layer 0.2 mm, seam position Aligned.
 - Process: Bambu Studio's stock "0.20mm Standard @BBL A1" profile with the support style preset to Tree (slim), but supports were switched off for these prints (the stringy mid-air bridges over the v20 button pockets came from printing them unsupported). Everything else (walls, infill, speeds) is that profile's default. Supports are not needed by design: the lid prints top face down, the caps upright and the bracket plate down.
 - Fit-critical dimensions (button bore, pin and pin-hole sizes, the bracket's press-fit pins) were tuned for this setup; a different printer or filament may need small adjustments.
+
+## Button keeper bracket tips
+- Put all eight buttons into the lid (from below, stems through the holes), then press the bracket on so its four pins enter the blind holes in the lid underside. This holds the buttons in with the lid right side up, so the rest of the assembly can be done in any orientation.
+- On the reference prints the pin tips bulged slightly. Shave a little off each tip with a hobby knife and push firmly with a tool; they then seat fine. Skip the bracket entirely if you prefer to assemble with the lid upside down.
