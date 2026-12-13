@@ -16,9 +16,9 @@
 5. Four #4 x 1/2 in. pan-head screws through the lid counterbores. Snug, not tight.
 6. Press a hat onto each stem from above. They are friction fits and sit flush with the lid; pry carefully with a fingernail if you need to remove one.
 
-## Paint pen
+## Label fill (optional)
 
-Fill the engraved text and arrows with a black paint pen, wipe the surface while wet or lightly sand it afterwards. For the inverted digits, paint the *recessed rectangle*; the digits stay as unpainted plastic.
+The labels are readable as printed. For more contrast, fill the engraved text and arrows with a black paint pen and wipe the surface while wet or lightly sand it afterwards. For the inverted digits, paint the *recessed rectangle*; the digits stay as unpainted plastic.
 
 ## If a button feels wrong
 

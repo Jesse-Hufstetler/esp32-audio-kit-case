@@ -21,7 +21,7 @@ A **cap** sits on the tactile switch, a **hat** is the finger pad.
 
 ## Labels
 
-Real text (Arial Black, installed with Windows) is engraved 0.8 mm deep by the generator. Meant to be filled with a black paint pen.
+Real text (Arial Black, installed with Windows) is engraved 0.8 mm deep by the generator. Readable as printed; they can optionally be filled with a black paint pen.
 
 - Digits 6-1 use an **inverted** treatment: a recessed rectangle with the digits left standing. On the lid top and the back wall.
 - Labels on the lid top are rotated 180 degrees in the drawing because the board is normally held with the buttons at the bottom.

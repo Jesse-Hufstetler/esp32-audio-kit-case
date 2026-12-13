@@ -5,7 +5,7 @@ A two-part printed enclosure for the "ESP32 Audio Kit V2.2 A618" board (AI-Think
 - lid windows for the headers, DIP switch, speaker plugs and battery connector, and wall openings for both micro-USB ports, the microSD slot and the two 3.5 mm jacks
 - separate printed **one-piece buttons** (stem + captive disc) that sit flush with the lid
 - a pocket that leaves the Wi-Fi antenna sticking out of the board free
-- engraved labels on the lid and walls, meant to be filled with a paint pen
+- engraved labels (0.8 mm deep) on the lid and walls; legible as printed, and optionally fillable with a paint pen
 - four optional, invisible mounting holes
 - no board screws: the PCB sits on printed locating pins and is clamped by rings on the lid
 
@@ -25,7 +25,7 @@ A two-part printed enclosure for the "ESP32 Audio Kit V2.2 A618" board (AI-Think
 
 - A 3D printer (designed on a Bambu printer; no supports needed). PLA/PETG both fine.
 - 4x **#4 x 1/2 in. pan-head sheet metal screws** for the lid (Everbilt 824671 worked very well). Optional extra screws of the same type for the mounting holes.
-- A black paint pen for the labels (optional).
+- Optional: a black paint pen to fill the labels (they are readable without it).
 
 ## Getting the files
 
