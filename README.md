@@ -63,5 +63,5 @@ Fit-test helpers: `src/gen_buttontest.py` (historic: the v20 hat-and-pocket butt
 
 Designed together with Claude (Anthropic's AI assistant), which wrote the generator and helped with the CAD workflow; measurements, test prints and design decisions came from the human maker.
 
-Code: MIT (`LICENSE`). Design files, images and docs: CC BY-SA 4.0 (`LICENSE-design.md`).
+Everything here (code, design files, images and docs) is public domain under CC0 1.0 (`LICENSE`). Use it however you like, no credit needed.
 Not affiliated with the board's seller or manufacturer.
