@@ -60,3 +60,6 @@ Real text (Arial Black, installed with Windows) is engraved 0.8 mm deep by the g
 ## v22
 - Button keeper: a 0.8 mm plate with 5.6 mm holes (tails pass, the discs' 45-degree cones do not) under the discs, a rail and posts up to the lid underside, and four 1.8 mm pins that press into blind holes in the lid underside. It holds the buttons in with the lid right side up, so the board can be assembled in any orientation. Optional: leave it out and the buttons work as in v21.
 - SPK label turned sideways and enlarged (4.0 mm).
+
+## v23
+- The 2 mm divider between the two 3.5 mm jack holes got in the way in use (removed with pliers on the v22 print). The two 9.5 mm holes are now joined into one slot, in both the base and the lid.

@@ -15,7 +15,7 @@ A two-part printed enclosure for the "ESP32 Audio Kit V2.2 A618" board (AI-Think
 
 ![Lid top, printed, at an angle](images/printed-v22-top-angle.webp)
 
-![The two mic holes in the side wall](images/printed-v22-mic-holes.webp)
+![The IN and OUT jacks on v22, which still had a divider between the two holes](images/printed-v22-jacks.webp)
 
 ![v22 lid top, buttons at the bottom](images/v22-lid-top.png)
 
@@ -23,7 +23,8 @@ A two-part printed enclosure for the "ESP32 Audio Kit V2.2 A618" board (AI-Think
 
 ## Status (honest)
 
-- **v22 is the final version: printed, assembled and working.** All buttons work, the board drops onto the locating pins, the openings and labels line up. Printed in white PETG on a Bambu Lab A1 (see `docs/assembly-and-printing.md`). The labels were filled with a paint pen on the recessed areas so the raised characters stand out.
+- **v23 is the current version.** The only change from v22 is that the divider between the IN and OUT jack holes is gone, leaving one wider opening. If you already printed v22, you can cut the divider out with pliers. v23 itself has not been printed yet; the change was tried by removing the divider from a v22 print.
+- **v22 was printed, assembled and works.** All buttons work, the board drops onto the locating pins, the openings and labels line up. Printed in white PETG on a Bambu Lab A1 (see `docs/assembly-and-printing.md`). The labels were filled with a paint pen on the recessed areas so the raised characters stand out.
 - Known quirk: the keeper bracket's four press-fit pins can come off the printer with slightly bulged tips and then need a hard push into their lid holes. Trim a little off each pin tip with a knife and press them in with a tool.
 - Older versions (v12 to v21) are kept only in the changelog in `docs/design-notes.md`; v17 and v18 were the first fully working prints.
 - Board dimensions come from calipers on one board; connector positions come from photos and were then tuned over several test-print rounds. See `docs/measurements.md`.
@@ -37,8 +38,8 @@ A two-part printed enclosure for the "ESP32 Audio Kit V2.2 A618" board (AI-Think
 
 ## Getting the files
 
-- `dist/case-v22-print.3mf` - ready to open in Bambu Studio / Orca / PrusaSlicer. Parts are already laid flat on the bed: base, lid (flipped so the top face is on the bed), 8 button caps and the optional button keeper bracket (all upright). You need only as many caps as buttons you use (6 numbered keys + BOOT + RST).
-- `dist/case-v22.step` - the same geometry as STEP (assembled positions) for other CAD tools.
+- `dist/case-v23-print.3mf` - ready to open in Bambu Studio / Orca / PrusaSlicer. Parts are already laid flat on the bed: base, lid (flipped so the top face is on the bed), 8 button caps and the optional button keeper bracket (all upright). You need only as many caps as buttons you use (6 numbered keys + BOOT + RST).
+- `dist/case-v23.step` - the same geometry as STEP (assembled positions) for other CAD tools.
 - `dist/*-historic.3mf` - small fit-test prints from earlier rounds, kept for reference.
 
 ## Building from source

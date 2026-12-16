@@ -110,6 +110,8 @@ for yc in (45.3, 30.7):
 box((X1 - 0.9, 15.4 - 7, Z_P - 0.1), (WALL + 1.8, 14, 3.6), "cut", "Lid")
 for yc in (24.5, 13.0):                                                                       # 3.5 mm jacks, round, through both halves
     cyl((OX0 - 1.0, yc, Z_P + 2.3), 9.5, WALL + 2.0, "cut", ["Base", "Lid"], axis="X")
+box((OX0 - 1.0, 13.0, Z_P + 2.3 - 4.75), (WALL + 2.0, 24.5 - 13.0, 9.5), "cut", "Base")    # v23: no divider between the jacks: the two holes merge into one slot
+box((OX0 - 1.0, 13.0, Z_P + 2.3 - 4.75), (WALL + 2.0, 24.5 - 13.0, 9.5), "cut", "Lid")
 
 # top windows
 box((-0.5, 29.95, Z_IN - 0.5), (9.0, 19.75, 4), "cut", "Lid")      # LOUT + ROUT speaker connectors (point up)
